@@ -1,0 +1,18 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  background:
+    radial-gradient(ellipse 80% 50% at 15% -10%, rgba(99, 102, 241, 0.35) 0%, transparent 55%),
+    radial-gradient(ellipse 60% 40% at 90% 110%, rgba(34, 211, 238, 0.12) 0%, transparent 50%),
+    linear-gradient(180deg, #06070b 0%, #0b0f1a 45%, #06070b 100%);
+}
+
+#root {
+  width: 100%;
+}
